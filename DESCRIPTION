@@ -23,3 +23,5 @@ VignetteBuilder: knitr
 Config/testthat/edition: 3
 Depends: 
     R (>= 3.5)
+URL: https://github.com/sloanetolb/MATH4753F25Sloane
+BugReports: https://github.com/sloanetolb/MATH4753F25Sloane/issues
