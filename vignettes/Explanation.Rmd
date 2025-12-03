@@ -1,0 +1,48 @@
+---
+title: "Explaining the Package"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Explaining the Package}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(MATH4753F25Sloane)
+```
+
+
+# Introduction
+
+This is the vignette for my package for MATH4753. In this package I will show the four functions working correctly, that are well documented.
+
+## First Function
+
+```{r}
+myfun(2)
+```
+
+## Second Function
+
+```{r}
+birthday(20)
+```
+
+## Third Function
+
+```{r}
+myclt(2, 20)
+```
+
+## Fourth Function
+
+```{r}
+myncurve(5, 5, 5)
+```
